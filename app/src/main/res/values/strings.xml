@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Tuin Herinneringen</string>
+    <string name="add_task">Taak toevoegen</string>
+    <string name="plant_name">Plantnaam</string>
+    <string name="task_title">Titel</string>
+    <string name="notes">Notities</string>
+    <string name="save">Opslaan</string>
+    <string name="task_type_label">Taaktype (bijv. Snoeien, Zaaien)</string>
+    <string name="pick_due_date">Kies datum</string>
+    <string name="recurrence_days">Herhaling (dagen, optioneel)</string>
+    <string name="upcoming_tasks">Aankomende taken</string>
+    <string name="no_tasks">Nog geen taken. Tik op + om te beginnen!</string>
+    <string name="notif_title">Tuinherinnering</string>
+    <string name="notif_action_done">Gedaan</string>
+    <string name="notif_action_snooze">Uitstellen tot morgen</string>
+    <string name="add_task_header">Taak toevoegen</string>
+</resources>
